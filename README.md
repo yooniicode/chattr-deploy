@@ -2,6 +2,12 @@
 
 AWS Cognito 기반 인증과 WebSocket 실시간 통신을 갖춘 협업 메시징 플랫폼입니다.
 
+## 발표 자료
+
+[![Chattr 발표 자료](docs/chattr-presentation-cover.png)](docs/chattr-presentation.pdf)
+
+서비스 소개, 기술 스택, 아키텍처, 시나리오, Terraform 구조, K6 부하테스트까지 37장입니다. 이미지를 누르면 PDF가 열립니다.
+
 ## 기술 스택
 
 | 분류 | 라이브러리 |
